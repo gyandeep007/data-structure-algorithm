@@ -1,0 +1,24 @@
+general format of backtracking
+
+function backtrack(currentState){
+
+      if reach at the end then
+        do something
+        return
+      end if
+
+
+      for each (state in all states){
+        if the state is visited then
+          continue
+        end if;
+
+        set the state to visited
+
+           recursive_call(next state)
+
+        set the state to unvisited
+
+      }
+
+}
